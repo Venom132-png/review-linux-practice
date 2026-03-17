@@ -1,0 +1,27 @@
+************* Module calculator
+calculator.py:5:0: C0303: Trailing whitespace (trailing-whitespace)
+calculator.py:8:0: C0303: Trailing whitespace (trailing-whitespace)
+calculator.py:12:0: C0303: Trailing whitespace (trailing-whitespace)
+calculator.py:15:0: C0303: Trailing whitespace (trailing-whitespace)
+calculator.py:22:0: C0303: Trailing whitespace (trailing-whitespace)
+calculator.py:25:0: C0303: Trailing whitespace (trailing-whitespace)
+calculator.py:29:0: C0305: Trailing newlines (trailing-newlines)
+calculator.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+calculator.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
+calculator.py:6:0: C0103: Function name "Add" doesn't conform to snake_case naming style (invalid-name)
+calculator.py:9:0: C0116: Missing function or method docstring (missing-function-docstring)
+calculator.py:13:0: C0116: Missing function or method docstring (missing-function-docstring)
+calculator.py:16:0: C0116: Missing function or method docstring (missing-function-docstring)
+calculator.py:17:4: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+calculator.py:16:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+calculator.py:23:0: C0116: Missing function or method docstring (missing-function-docstring)
+calculator.py:23:0: C0103: Function name "calculateArea" doesn't conform to snake_case naming style (invalid-name)
+calculator.py:26:0: C0103: Constant name "result1" doesn't conform to UPPER_CASE naming style (invalid-name)
+calculator.py:27:0: C0103: Constant name "result2" doesn't conform to UPPER_CASE naming style (invalid-name)
+calculator.py:2:0: W0611: Unused import os (unused-import)
+calculator.py:3:0: W0611: Unused import sys (unused-import)
+calculator.py:4:0: W0611: Unused import math (unused-import)
+
+------------------------------------------------------------------
+Your code has been rated at 0.00/10 (previous run: 0.00/10, +0.00)
+

@@ -1,0 +1,17 @@
+************* Module calculator
+task2/calculator.py:3:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:4:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:8:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:9:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:13:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:14:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:18:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:19:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:25:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:26:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:30:0: C0303: Trailing whitespace (trailing-whitespace)
+task2/calculator.py:31:0: C0303: Trailing whitespace (trailing-whitespace)
+
+------------------------------------------------------------------
+Your code has been rated at 2.50/10 (previous run: 2.50/10, +0.00)
+
